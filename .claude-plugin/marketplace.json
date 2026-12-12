@@ -1,0 +1,5 @@
+{
+  "name": "deep-space-theme",
+  "owner": { "name": "t4tmjnkpw2-blip" },
+  "plugins": [{ "name": "deep-space", "source": "./" }]
+}
