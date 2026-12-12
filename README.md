@@ -18,4 +18,4 @@ claude plugin install deep-space --marketplace t4tmjnkpw2-blip/deep-space-theme
 
 In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins, Add marketplace with `t4tmjnkpw2-blip/deep-space-theme`, then Add plugin.
 
-This repository is private, so the install works only for people who can read it on GitHub and whose computer already has a git credential for github.com (an SSH key, or `gh auth login` then `gh auth setup-git`).
+This repository is public, so anyone can install the theme with the commands above; no GitHub sign-in is needed.
